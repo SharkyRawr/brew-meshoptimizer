@@ -11,7 +11,7 @@ jobs:
   test:
     strategy:
       matrix:
-        os: [macos-15, macos-26, ubuntu-latest]
+        os: [xcode-27, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout repository
